@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: notesapp
-        image: rashmidevops1/my-note-app:blue
+        image: deena6646/my-note-app:blue
         ports:
         - containerPort: 8000
